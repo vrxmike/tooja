@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Colors */
+  --color-primary: #C5A059;
+  --color-on-primary: #1A1918;
+  --color-antique-gold: #C5A059;
+  --color-antique-gold-ink: #7D6127;
+  --color-deep-obsidian: #0E0E10;
+  --color-on-obsidian: #F7F5F0;
+  --color-on-obsidian-muted: #B8B2A8;
+  --color-warm-alabaster: #F7F5F0;
+  --color-soft-limestone: #EFECE6;
+  --color-charcoal-ink: #1A1918;
+  --color-warm-taupe: #6B665E;
+  --color-hairline-light: #DCD6CB;
+  --color-hairline-dark: #262522;
+  --color-hairline-gold-dark: #2E2A22;
+  --color-surface: #F7F5F0;
+  --color-surface-secondary: #EFECE6;
+  --color-on-surface: #1A1918;
+  --color-on-surface-muted: #6B665E;
+  --color-outline: #DCD6CB;
+
+  /* Border Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-gutter-2xl: 48px;
+  --spacing-section-y: 120px;
+  --spacing-section-y-sm: 64px;
+  --spacing-page-margin: 48px;
+
+  /* Font Families */
+  --font-display: var(--font-cormorant-garamond), "Cormorant Garamond", serif;
+  --font-headline: var(--font-cormorant-garamond), "Cormorant Garamond", serif;
+  --font-title: var(--font-cormorant-garamond), "Cormorant Garamond", serif;
+  --font-body: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-eyebrow: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-label: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+
+  /* Typography Scale */
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 72px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 500;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 500;
+
+  --text-headline-lg: 44px;
+  --text-headline-lg--line-height: 52px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 500;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 500;
+
+  --text-headline-md: 36px;
+  --text-headline-md--line-height: 44px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 500;
+
+  --text-headline-md-mobile: 24px;
+  --text-headline-md-mobile--line-height: 30px;
+  --text-headline-md-mobile--letter-spacing: 0px;
+  --text-headline-md-mobile--font-weight: 500;
+
+  --text-headline-sm: 26px;
+  --text-headline-sm--line-height: 34px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 500;
+
+  --text-title-md: 22px;
+  --text-title-md--line-height: 30px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 30px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 26px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 22px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-eyebrow: 11px;
+  --text-eyebrow--line-height: 16px;
+  --text-eyebrow--letter-spacing: 2px;
+  --text-eyebrow--font-weight: 600;
+
+  --text-label-lg: 12px;
+  --text-label-lg--line-height: 16px;
+  --text-label-lg--letter-spacing: 2.16px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 11px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 1.98px;
+  --text-label-md--font-weight: 500;
+
+  /* Transitions */
+  --ease-state-change: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@utility duration-state-change {
+  transition-duration: 200ms;
+}
+
+@utility duration-surface-enter {
+  transition-duration: 400ms;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
