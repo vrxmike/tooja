@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import { COLLECTIONS, COLLECTIONS_HEADER } from "@/data/siteContent";
 
@@ -132,22 +133,30 @@ export function CollectionsSection() {
                 aria-label={`${index + 1} of ${COLLECTIONS.length}: ${item.title}`}
                 className="snap-start shrink-0 w-[86%] sm:w-[70%] md:w-[calc(50%-1rem)] lg:w-auto flex flex-col gap-gutter-md bg-transparent"
               >
-                <div className="relative aspect-[4/5] w-full bg-soft-limestone overflow-hidden rounded-none border border-hairline-light">
+                <Link
+                  href={`/collections/${item.slug}`}
+                  className="group relative aspect-[4/5] w-full bg-soft-limestone overflow-hidden rounded-none border border-hairline-light block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-antique-gold"
+                >
                   <Image
                     src={item.imageSrc}
                     alt={item.imageAlt}
                     fill
                     sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 86vw"
-                    className="object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.02]"
+                    className="object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]"
                   />
-                </div>
+                </Link>
 
                 <header className="flex flex-col gap-gutter-sm pt-2">
                   <span className="font-eyebrow text-eyebrow uppercase text-antique-gold-ink">
                     {item.eyebrow}
                   </span>
                   <h3 className="font-headline text-title-md sm:text-headline-sm text-charcoal-ink">
-                    {item.title}
+                    <Link
+                      href={`/collections/${item.slug}`}
+                      className="hover:text-antique-gold-ink transition-colors duration-state-change"
+                    >
+                      {item.title}
+                    </Link>
                   </h3>
                 </header>
 
@@ -170,8 +179,8 @@ export function CollectionsSection() {
                       arrow_forward
                     </span>
                   </a>
-                  <a
-                    href="#instagram"
+                  <Link
+                    href={`/collections/${item.slug}`}
                     className="inline-flex items-center gap-1.5 text-charcoal-ink border-b border-hairline-light pb-0.5 transition-colors duration-state-change hover:text-antique-gold-ink hover:border-antique-gold-ink"
                   >
                     <span className="font-label text-label-md uppercase">
@@ -183,7 +192,7 @@ export function CollectionsSection() {
                     >
                       arrow_forward
                     </span>
-                  </a>
+                  </Link>
                 </footer>
               </article>
             ))}

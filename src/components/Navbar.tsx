@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   BRAND_LOGO,
   CONSULTATION_CONTENT,
@@ -38,8 +39,8 @@ export function Navbar() {
       <header className="sticky top-0 z-40 h-16 sm:h-20 bg-deep-obsidian border-b border-hairline-dark">
         <div className="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-page-margin flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
           {/* Left: Tooja Decor gold logo */}
-          <a
-            href="#top"
+          <Link
+            href="/"
             className="flex items-center shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-antique-gold"
             aria-label="Tooja Decor Evolution Interiors Home"
           >
@@ -51,7 +52,7 @@ export function Navbar() {
               priority
               className="h-10 sm:h-12 lg:h-14 w-auto object-contain mix-blend-lighten"
             />
-          </a>
+          </Link>
 
           {/* Center: Four minimal uppercase links (768px+) */}
           <nav
@@ -129,8 +130,8 @@ export function Navbar() {
       >
         {/* Sidebar Header */}
         <div className="h-16 sm:h-20 px-5 border-b border-hairline-dark flex items-center justify-between gap-3">
-          <a
-            href="#top"
+          <Link
+            href="/"
             onClick={closeMenu}
             tabIndex={isMenuOpen ? 0 : -1}
             className="flex items-center shrink-0"
@@ -143,7 +144,7 @@ export function Navbar() {
               height={256}
               className="h-10 w-auto object-contain mix-blend-lighten"
             />
-          </a>
+          </Link>
 
           <button
             type="button"
