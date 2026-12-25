@@ -72,8 +72,8 @@ export function CollectionsSection() {
               {COLLECTIONS_HEADER.description}
             </p>
 
-            {/* Prev / Next Controls + Slide Counter */}
-            <div className="flex items-center justify-between md:justify-end gap-4 w-full md:w-auto">
+            {/* Prev / Next Controls + Slide Counter (mobile & tablet slider only) */}
+            <div className="flex lg:hidden items-center justify-between md:justify-end gap-4 w-full md:w-auto">
               <span className="font-eyebrow text-eyebrow uppercase text-antique-gold-ink tabular-nums">
                 {String(activeIndex + 1).padStart(2, "0")} /{" "}
                 {String(COLLECTIONS.length).padStart(2, "0")}
@@ -120,7 +120,7 @@ export function CollectionsSection() {
           <div
             ref={trackRef}
             onScroll={handleScroll}
-            className="flex gap-5 sm:gap-6 md:gap-8 lg:gap-gutter-xl overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex gap-5 sm:gap-6 md:gap-8 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:grid lg:grid-cols-4 lg:gap-6 xl:gap-gutter-lg lg:overflow-visible lg:pb-0"
           >
             {COLLECTIONS.map((item, index) => (
               <article
@@ -130,14 +130,14 @@ export function CollectionsSection() {
                 }}
                 aria-roledescription="slide"
                 aria-label={`${index + 1} of ${COLLECTIONS.length}: ${item.title}`}
-                className="snap-start shrink-0 w-[86%] sm:w-[70%] md:w-[calc(50%-1rem)] lg:w-[calc(50%-1rem)] flex flex-col gap-gutter-md bg-transparent"
+                className="snap-start shrink-0 w-[86%] sm:w-[70%] md:w-[calc(50%-1rem)] lg:w-auto flex flex-col gap-gutter-md bg-transparent"
               >
                 <div className="relative aspect-[4/5] w-full bg-soft-limestone overflow-hidden rounded-none border border-hairline-light">
                   <Image
                     src={item.imageSrc}
                     alt={item.imageAlt}
                     fill
-                    sizes="(min-width: 768px) 50vw, 86vw"
+                    sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 86vw"
                     className="object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.02]"
                   />
                 </div>
@@ -189,9 +189,9 @@ export function CollectionsSection() {
             ))}
           </div>
 
-          {/* Slide Indicator Dots */}
+          {/* Slide Indicator Dots (mobile & tablet slider only) */}
           <div
-            className="mt-8 flex items-center justify-center gap-2.5"
+            className="mt-8 flex lg:hidden items-center justify-center gap-2.5"
             role="tablist"
             aria-label="Choose a pillar slide"
           >
