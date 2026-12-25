@@ -1,6 +1,5 @@
 import { CollectionsSection } from "@/components/CollectionsSection";
 import { Footer } from "@/components/Footer";
-import { HeritageSection } from "@/components/HeritageSection";
 import { HeroSection } from "@/components/HeroSection";
 import { InstagramShowcaseSection } from "@/components/InstagramShowcaseSection";
 import { Navbar } from "@/components/Navbar";
@@ -15,7 +14,6 @@ export default function HomePage() {
         <InstagramShowcaseSection />
         <ProcessSection />
         <CollectionsSection />
-        <HeritageSection />
       </main>
       <Footer />
     </div>

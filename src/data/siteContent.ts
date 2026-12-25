@@ -45,14 +45,12 @@ export const BRAND_LOGO = {
 export const NAV_LINKS: NavLink[] = [
   { label: "Installations", href: "#instagram" },
   { label: "Collections", href: "#collections" },
-  { label: "Heritage", href: "#heritage" },
   { label: "Our Process", href: "#process" },
 ];
 
 export const FOOTER_NAV_LINKS: NavLink[] = [
   { label: "Installations", href: "#instagram" },
   { label: "Collections", href: "#collections" },
-  { label: "Heritage", href: "#heritage" },
   { label: "Process", href: "#process" },
 ];
 
@@ -68,11 +66,12 @@ export const HERO_CONTENT = {
     label: "Explore OUR WORK",
     href: "#collections",
   },
-  videoSrc: "/images/instagram/master-suite-bespoke.mp4",
-  videoPosterSrc: "/images/instagram/posters/master-suite-bespoke.jpg",
+  videoSrc: "/images/instagram/private-residence-installation.mp4",
+  videoPosterSrc:
+    "/images/instagram/posters/private-residence-installation.jpg",
   imageSrc: "/images/hero-living-room.jpg",
   imageAlt:
-    "Bespoke Tooja Decor master suite showcasing fluted upholstered furniture and architectural wall paneling",
+    "Private residence walkthrough showcasing Tooja Decor custom drapery installation",
 } as const;
 
 export const COLLECTIONS_HEADER = {
@@ -123,19 +122,6 @@ export const COLLECTIONS: CollectionItem[] = [
     imageAlt: "Sculptural custom-upholstered lounge seating with walnut accents",
   },
 ];
-
-export const HERITAGE_CONTENT = {
-  eyebrow: "OUR LEGACY",
-  headline: "Built on Discretion, Enduring Craft, and Referrals.",
-  paragraphs: [
-    "For over three decades, Tooja Decor Evolution has quietly outfitted Kenya’s most distinguished private residences, executive boardrooms, and public institutions. Our reputation was never built on mass-market volume, but on private introductions from clients who value unhurried precision.",
-    "Every bolt of Belgian linen, every custom-milled brass rod, and every hand-finished pleat is selected for longevity—ensuring each space carries quiet authority long after installation day.",
-  ],
-  quote: "“True luxury speaks softly and lasts for decades.”",
-  imageSrc: "/images/heritage-craftsmanship.jpg",
-  imageAlt:
-    "Luxury drapery fabric swatches, tailored curtain pleats, and brushed brass hardware in natural light",
-} as const;
 
 export const PROCESS_HEADER = {
   eyebrow: "HOW WE WORK",
