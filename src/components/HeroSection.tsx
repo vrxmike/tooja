@@ -1,20 +1,59 @@
-import Image from "next/image";
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import { HERO_CONTENT } from "@/data/siteContent";
 
 export function HeroSection() {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (prefersReducedMotion) {
+      video.pause();
+      return;
+    }
+
+    video.play().catch(() => {
+      video.pause();
+    });
+  }, []);
+
+  const togglePlayback = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) {
+      video.play().catch(() => {});
+    } else {
+      video.pause();
+    }
+  };
+
   return (
     <section className="relative min-h-[calc(100svh-4rem)] sm:min-h-[calc(100svh-5rem)] md:min-h-[90vh] bg-deep-obsidian flex items-center overflow-hidden">
-      <Image
-        src={HERO_CONTENT.imageSrc}
-        alt={HERO_CONTENT.imageAlt}
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-center"
+      <video
+        ref={videoRef}
+        src={HERO_CONTENT.videoSrc}
+        poster={HERO_CONTENT.videoPosterSrc}
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+        onPlay={() => setIsPaused(false)}
+        onPause={() => setIsPaused(true)}
+        className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
       {/* Responsive gradient overlay for crisp text legibility on mobile & desktop */}
-      <div className="absolute inset-0 bg-gradient-to-t from-deep-obsidian via-deep-obsidian/85 to-deep-obsidian/55 md:bg-gradient-to-r md:from-deep-obsidian md:via-deep-obsidian/85 md:to-deep-obsidian/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-deep-obsidian via-deep-obsidian/85 to-deep-obsidian/55 md:bg-gradient-to-r md:from-deep-obsidian md:via-deep-obsidian/85 md:to-deep-obsidian/25" />
 
       <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-page-margin py-12 sm:py-section-y-sm">
         <div className="max-w-2xl flex flex-col items-start gap-gutter-md sm:gap-gutter-lg">
@@ -57,6 +96,18 @@ export function HeroSection() {
           </div>
         </div>
       </div>
+
+      {/* Subtle play/pause control for background motion */}
+      <button
+        type="button"
+        onClick={togglePlayback}
+        aria-label={isPaused ? "Play background video" : "Pause background video"}
+        className="absolute bottom-5 right-5 z-10 inline-flex items-center gap-2 px-3 py-2 bg-deep-obsidian/70 text-on-obsidian border border-antique-gold/40 rounded-sm backdrop-blur-xs transition-colors duration-state-change hover:border-antique-gold hover:text-antique-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-antique-gold cursor-pointer"
+      >
+        <span className="font-label text-label-md uppercase">
+          {isPaused ? "Play" : "Pause"}
+        </span>
+      </button>
     </section>
   );
 }

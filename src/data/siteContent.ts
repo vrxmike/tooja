@@ -30,6 +30,16 @@ export interface PortfolioItem {
   imageAlt: string;
 }
 
+export interface InstagramReelItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  duration: string;
+  videoSrc: string;
+  posterSrc: string;
+  posterAlt: string;
+}
+
 export interface SocialLink {
   label: string;
   href: string;
@@ -67,9 +77,11 @@ export const HERO_CONTENT = {
     label: "Explore OUR WORK",
     href: "#collections",
   },
+  videoSrc: "/images/instagram/master-suite-bespoke.mp4",
+  videoPosterSrc: "/images/instagram/posters/master-suite-bespoke.jpg",
   imageSrc: "/images/hero-living-room.jpg",
   imageAlt:
-    "Sunlit luxury living room featuring floor-to-ceiling layered linen sheers, brushed brass curtain rods, plush neutral carpeting, and bespoke lounge seating",
+    "Bespoke Tooja Decor master suite showcasing fluted upholstered furniture and architectural wall paneling",
 } as const;
 
 export const AUTHORITY_ITEMS: AuthorityItem[] = [
@@ -206,6 +218,68 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     imageSrc: "/images/portfolio-diplomatic-reception.jpg",
     imageAlt:
       "Diplomatic Reception with architectural brass curtain rods and statement seating",
+  },
+];
+
+export const INSTAGRAM_SHOWCASE_HEADER = {
+  eyebrow: "FROM INSTAGRAM • @TOOJA.DECOR.E",
+  headline: "Inside Our Recent Installations",
+  description:
+    "Walkthroughs and behind-the-scenes glimpses of bespoke drapery, custom bedrooms, and private residential fittings across Kenya.",
+  profileHref: "https://www.instagram.com/tooja.decor.e/",
+  profileLabel: "Follow @tooja.decor.e",
+} as const;
+
+export const INSTAGRAM_REELS: InstagramReelItem[] = [
+  {
+    id: "master-suite-bespoke",
+    title: "Bespoke Master Suite",
+    subtitle: "Fluted Upholstery & Geometric Wall Paneling",
+    duration: "0:23",
+    videoSrc: "/images/instagram/master-suite-bespoke.mp4",
+    posterSrc: "/images/instagram/posters/master-suite-bespoke.jpg",
+    posterAlt:
+      "Custom fluted upholstered bed frame, matching bedside cabinetry, and geometric paneled accent wall by Tooja Decor",
+  },
+  {
+    id: "private-residence-installation",
+    title: "Private Residence Fitting",
+    subtitle: "Full-Home White-Glove Drapery Installation",
+    duration: "1:00",
+    videoSrc: "/images/instagram/private-residence-installation.mp4",
+    posterSrc: "/images/instagram/posters/private-residence-installation.jpg",
+    posterAlt:
+      "Grand multi-story private residence walkthrough showcasing Tooja Decor drapery installation",
+  },
+  {
+    id: "layered-drapery-sheers",
+    title: "Layered Drapery & Sheers",
+    subtitle: "Ceiling-Track Pleats & Warm Cove Lighting",
+    duration: "0:18",
+    videoSrc: "/images/instagram/layered-drapery-sheers.mp4",
+    posterSrc: "/images/instagram/posters/layered-drapery-sheers.jpg",
+    posterAlt:
+      "Floor-to-ceiling pleated blackout drapery paired with soft translucent white sheers under warm cove lighting",
+  },
+  {
+    id: "skyline-lounge-drapery",
+    title: "Skyline Residence Lounge",
+    subtitle: "Taupe Drapery & Sculptural Seating",
+    duration: "0:32",
+    videoSrc: "/images/instagram/skyline-lounge-drapery.mp4",
+    posterSrc: "/images/instagram/posters/skyline-lounge-drapery.jpg",
+    posterAlt:
+      "Nairobi skyline apartment lounge with tailored taupe curtains, white sheers, and sculptural armchair",
+  },
+  {
+    id: "funzi-coast-villa-highlight",
+    title: "Funzi Coast Villa",
+    subtitle: "Coastal Residential Commission • Highlight",
+    duration: "0:15",
+    videoSrc: "/images/instagram/funzi-coast-villa-highlight.mp4",
+    posterSrc: "/images/instagram/posters/funzi-coast-villa-highlight.jpg",
+    posterAlt:
+      "Modern stone-accented coastal villa project site in Funzi, Coast, Kenya",
   },
 ];
 
