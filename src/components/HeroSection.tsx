@@ -57,10 +57,6 @@ export function HeroSection() {
 
       <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-page-margin py-12 sm:py-section-y-sm">
         <div className="max-w-2xl flex flex-col items-start gap-gutter-md sm:gap-gutter-lg">
-          <span className="font-eyebrow text-eyebrow uppercase text-antique-gold">
-            {HERO_CONTENT.eyebrow}
-          </span>
-
           <h1 className="font-display text-display-lg-mobile sm:text-[46px] sm:leading-[54px] lg:text-display-lg text-on-obsidian text-balance">
             {HERO_CONTENT.headline}
           </h1>

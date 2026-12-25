@@ -67,7 +67,6 @@ export const FOOTER_NAV_LINKS: NavLink[] = [
 ];
 
 export const HERO_CONTENT = {
-  eyebrow: "OVER 30 YEARS OF BESPOKE INTERIORS • NAIROBI",
   headline: "Interiors Tailored for Distinction.",
   description:
     "Bespoke curtains, architectural hardware, fine carpeting, and custom furniture crafted for private residences, executive offices, and institutions.",
