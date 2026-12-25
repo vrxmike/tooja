@@ -3,11 +3,6 @@ export interface NavLink {
   href: string;
 }
 
-export interface AuthorityItem {
-  title: string;
-  description: string;
-}
-
 export interface CollectionItem {
   eyebrow: string;
   title: string;
@@ -62,7 +57,7 @@ export const FOOTER_NAV_LINKS: NavLink[] = [
 export const HERO_CONTENT = {
   headline: "TOOJA DECOR, 30+ YEARS EXPERIENCE",
   description:
-    "Tooja Decor: Specialists in custom curtains, rods & rails, carpeting, and custom furniture.",
+    "Specialists in custom curtains, rods & rails, carpeting, and custom furniture.",
   primaryCta: {
     label: "Book a Private Consultation",
     href: "#consultation",
@@ -77,24 +72,6 @@ export const HERO_CONTENT = {
   imageAlt:
     "Bespoke Tooja Decor master suite showcasing fluted upholstered furniture and architectural wall paneling",
 } as const;
-
-export const AUTHORITY_ITEMS: AuthorityItem[] = [
-  {
-    title: "30+ Years",
-    description:
-      "Three decades of word-of-mouth trust and master craftsmanship.",
-  },
-  {
-    title: "Residential & Executive",
-    description:
-      "Trusted by private estates, corporate leaders, and public institutions.",
-  },
-  {
-    title: "End-to-End Execution",
-    description:
-      "From private fabric curation and tailoring to white-glove installation.",
-  },
-];
 
 export const COLLECTIONS_HEADER = {
   eyebrow: "OUR EXPERTISE",

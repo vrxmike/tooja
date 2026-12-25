@@ -1,4 +1,3 @@
-import { AuthorityBar } from "@/components/AuthorityBar";
 import { CollectionsSection } from "@/components/CollectionsSection";
 import { Footer } from "@/components/Footer";
 import { HeritageSection } from "@/components/HeritageSection";
@@ -14,10 +13,9 @@ export default function HomePage() {
       <main id="top" className="flex-1">
         <HeroSection />
         <InstagramShowcaseSection />
-        <AuthorityBar />
+        <ProcessSection />
         <CollectionsSection />
         <HeritageSection />
-        <ProcessSection />
       </main>
       <Footer />
     </div>

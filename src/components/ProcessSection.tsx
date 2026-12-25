@@ -4,7 +4,7 @@ export function ProcessSection() {
   return (
     <section
       id="process"
-      className="bg-warm-alabaster py-14 sm:py-section-y-sm lg:py-section-y"
+      className="bg-soft-limestone border-y border-hairline-light py-14 sm:py-section-y-sm lg:py-section-y"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin">
         <div className="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm mb-10 sm:mb-14 md:mb-16">
