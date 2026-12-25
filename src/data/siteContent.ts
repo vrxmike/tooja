@@ -28,8 +28,10 @@ export interface InstagramReelItem {
   posterAlt: string;
 }
 
+export type SocialPlatform = "instagram" | "tiktok" | "facebook" | "whatsapp";
+
 export interface SocialLink {
-  platform: "instagram" | "tiktok" | "facebook";
+  platform: SocialPlatform;
   label: string;
   handle?: string;
   href: string;
@@ -254,4 +256,14 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   { platform: "tiktok", label: "TikTok", href: "https://tiktok.com" },
   { platform: "facebook", label: "Facebook", href: "https://facebook.com" },
+];
+
+export const STICKY_SOCIAL_LINKS: SocialLink[] = [
+  ...SOCIAL_LINKS,
+  {
+    platform: "whatsapp",
+    label: "WhatsApp",
+    handle: "+254 790 384963",
+    href: "https://wa.me/254790384963",
+  },
 ];

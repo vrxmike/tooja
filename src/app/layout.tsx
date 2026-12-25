@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import { StickySocialRail } from "@/components/StickySocialRail";
 import "./globals.css";
 
 const cormorantGaramond = Cormorant_Garamond({
@@ -42,6 +43,7 @@ export default function RootLayout({
       </head>
       <body className="bg-warm-alabaster text-charcoal-ink font-body antialiased selection:bg-primary selection:text-on-primary">
         {children}
+        <StickySocialRail />
       </body>
     </html>
   );
