@@ -61,7 +61,7 @@ export function HeroSection() {
             {HERO_CONTENT.headline}
           </h1>
 
-          <p className="font-body text-body-md sm:text-body-lg text-on-obsidian-muted max-w-xl text-pretty">
+          <p className="font-body text-xl leading-relaxed sm:text-2xl sm:leading-9 lg:text-[28px] lg:leading-[40px] text-on-obsidian-muted max-w-2xl text-pretty">
             {HERO_CONTENT.description}
           </p>
 

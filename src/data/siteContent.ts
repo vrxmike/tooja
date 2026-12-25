@@ -67,9 +67,9 @@ export const FOOTER_NAV_LINKS: NavLink[] = [
 ];
 
 export const HERO_CONTENT = {
-  headline: "Interiors Tailored for Distinction.",
+  headline: "TOOJA DECOR, 30+ YEARS EXPERIENCE",
   description:
-    "Bespoke curtains, architectural hardware, fine carpeting, and custom furniture crafted for private residences, executive offices, and institutions.",
+    "Tooja Decor: Specialists in custom curtains, rods & rails, carpeting, and custom furniture.",
   primaryCta: {
     label: "Book a Private Consultation",
     href: "#consultation",
