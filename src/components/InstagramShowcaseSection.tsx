@@ -18,9 +18,6 @@ export function InstagramShowcaseSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-md md:gap-gutter-lg items-end mb-10 sm:mb-12 md:mb-14">
           <div className="md:col-span-8 flex flex-col gap-gutter-sm">
-            <span className="font-eyebrow text-eyebrow uppercase text-antique-gold-ink">
-              {INSTAGRAM_SHOWCASE_HEADER.eyebrow}
-            </span>
             <h2 className="font-headline text-headline-lg-mobile sm:text-headline-md lg:text-headline-lg text-charcoal-ink text-balance">
               {INSTAGRAM_SHOWCASE_HEADER.headline}
             </h2>

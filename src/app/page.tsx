@@ -14,12 +14,12 @@ export default function HomePage() {
       <Navbar />
       <main id="top" className="flex-1">
         <HeroSection />
+        <InstagramShowcaseSection />
         <AuthorityBar />
         <CollectionsSection />
         <HeritageSection />
         <ProcessSection />
         <PortfolioSection />
-        <InstagramShowcaseSection />
       </main>
       <Footer />
     </div>

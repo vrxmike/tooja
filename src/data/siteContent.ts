@@ -41,7 +41,9 @@ export interface InstagramReelItem {
 }
 
 export interface SocialLink {
+  platform: "instagram" | "tiktok" | "facebook";
   label: string;
+  handle?: string;
   href: string;
 }
 
@@ -222,7 +224,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
 ];
 
 export const INSTAGRAM_SHOWCASE_HEADER = {
-  eyebrow: "FROM INSTAGRAM • @TOOJA.DECOR.E",
   headline: "Inside Our Recent Installations",
   description:
     "Walkthroughs and behind-the-scenes glimpses of bespoke drapery, custom bedrooms, and private residential fittings across Kenya.",
@@ -308,9 +309,11 @@ export const FOOTER_INFO = {
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    label: "Instagram (@tooja.decor.e)",
-    href: "https://instagram.com/tooja.decor.e",
+    platform: "instagram",
+    label: "Instagram",
+    handle: "@tooja.decor.e",
+    href: "https://www.instagram.com/tooja.decor.e/",
   },
-  { label: "TikTok", href: "https://tiktok.com" },
-  { label: "Facebook", href: "https://facebook.com" },
+  { platform: "tiktok", label: "TikTok", href: "https://tiktok.com" },
+  { platform: "facebook", label: "Facebook", href: "https://facebook.com" },
 ];
