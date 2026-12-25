@@ -71,7 +71,7 @@ export function CollectionsSection() {
                   </span>
                 </a>
                 <a
-                  href="#portfolio"
+                  href="#instagram"
                   className="inline-flex items-center gap-1.5 text-charcoal-ink border-b border-hairline-light pb-0.5 transition-colors duration-state-change hover:text-antique-gold-ink hover:border-antique-gold-ink"
                 >
                   <span className="font-label text-label-md uppercase">

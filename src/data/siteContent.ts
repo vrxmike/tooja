@@ -23,13 +23,6 @@ export interface ProcessStep {
   description: string;
 }
 
-export interface PortfolioItem {
-  title: string;
-  subtitle: string;
-  imageSrc: string;
-  imageAlt: string;
-}
-
 export interface InstagramReelItem {
   id: string;
   title: string;
@@ -53,17 +46,17 @@ export const BRAND_LOGO = {
 } as const;
 
 export const NAV_LINKS: NavLink[] = [
+  { label: "Installations", href: "#instagram" },
   { label: "Collections", href: "#collections" },
   { label: "Heritage", href: "#heritage" },
   { label: "Our Process", href: "#process" },
-  { label: "Portfolio", href: "#portfolio" },
 ];
 
 export const FOOTER_NAV_LINKS: NavLink[] = [
+  { label: "Installations", href: "#instagram" },
   { label: "Collections", href: "#collections" },
   { label: "Heritage", href: "#heritage" },
   { label: "Process", href: "#process" },
-  { label: "Portfolio", href: "#portfolio" },
 ];
 
 export const HERO_CONTENT = {
@@ -188,37 +181,6 @@ export const PROCESS_STEPS: ProcessStep[] = [
     title: "White-Glove Installation",
     description:
       "Discreet, punctual delivery and precision fitting by our seasoned in-house specialists.",
-  },
-];
-
-export const PORTFOLIO_HEADER = {
-  eyebrow: "SELECTED COMMISSIONS",
-  headline: "Spaces We Have Shaped",
-  privacyNote:
-    "Client privacy respected across all residential and executive commissions.",
-} as const;
-
-export const PORTFOLIO_ITEMS: PortfolioItem[] = [
-  {
-    title: "Private Residence",
-    subtitle: "Layered Sheers & Custom Lounge",
-    imageSrc: "/images/portfolio-private-residence.jpg",
-    imageAlt:
-      "Private Residence featuring layered sheer curtains and custom lounge seating",
-  },
-  {
-    title: "Executive Suite",
-    subtitle: "Tailored Drapery & Wall-to-Wall Carpeting",
-    imageSrc: "/images/portfolio-executive-suite.jpg",
-    imageAlt:
-      "Executive Suite with tailored drapery and wall-to-wall carpeting",
-  },
-  {
-    title: "Diplomatic Reception",
-    subtitle: "Architectural Rods & Statement Seating",
-    imageSrc: "/images/portfolio-diplomatic-reception.jpg",
-    imageAlt:
-      "Diplomatic Reception with architectural brass curtain rods and statement seating",
   },
 ];
 
